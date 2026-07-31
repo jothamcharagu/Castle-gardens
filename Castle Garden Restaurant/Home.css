@@ -53,7 +53,7 @@ li {
 }
 .hero {
   position: relative;
-  background-image: url("/CSS/Castle Garden Restaurant/images/hero.jpg");
+  background-image: url("hero.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -205,15 +205,15 @@ h1 {
   color: #f8ebab;
 }
 .arrows{
-  width: 10px;
-  height: 10px;
+  width: 15px;
+  height: 15px;
   border: 1px solid;
-  border-radius: 100%;
-  background:#f8ebab;
-  color:black;
+  border-radius: 50%;
+  background: white;
+  color: black;
   cursor: pointer;
   font-size: 18px;
-  margin-left: 5px;
+  margin-left: 10px;
 }
 .events-container {
   display: grid;
